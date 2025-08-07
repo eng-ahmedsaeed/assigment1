@@ -36,7 +36,7 @@ export default function Portofolio() {
         <i className="fa-solid fa-minus" />
       </div>
       <div className="cardContainer   row w-100 g-5 ps-5 pe-5">
-        <div  onClick={()=>{hanldeImage("../src/assets/poert1.png")}} className="card   col-md-4 ">
+        <div  onClick={()=>{hanldeImage("../assets/poert1.png")}} className="card   col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/poert1.png "
@@ -49,7 +49,7 @@ export default function Portofolio() {
             />
           </div>
         </div>
-        <div  onClick={()=>{hanldeImage("../src/assets/port2.png")}} className="card  col-md-4 ">
+        <div  onClick={()=>{hanldeImage("../assets/port2.png")}} className="card  col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/port2.png "
@@ -62,7 +62,7 @@ export default function Portofolio() {
             />
           </div>
         </div>
-        <div  onClick={()=>{hanldeImage("../src/assets/port3.png")}} className="card  col-md-4 ">
+        <div  onClick={()=>{hanldeImage("../assets/port3.png")}} className="card  col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/port3.png "
@@ -75,7 +75,7 @@ export default function Portofolio() {
             />
           </div>
         </div>
-        <div  onClick={()=>{hanldeImage("../src/assets/poert1.png")}} className="card  col-md-4 ">
+        <div  onClick={()=>{hanldeImage("../assets/poert1.png")}} className="card  col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/poert1.png "
@@ -88,7 +88,7 @@ export default function Portofolio() {
             />
           </div>
         </div>
-        <div onClick={()=>{hanldeImage("../src/assets/port2.png")}} className="card  col-md-4 ">
+        <div onClick={()=>{hanldeImage("../assets/port2.png")}} className="card  col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/port2.png "
@@ -101,7 +101,7 @@ export default function Portofolio() {
             />
           </div>
         </div>
-        <div onClick={()=>{hanldeImage("../src/assets/port3.png")}} className="card  col-md-4 ">
+        <div onClick={()=>{hanldeImage("../assets/port3.png")}} className="card  col-md-4 ">
           <img
             className="w-100 rounded-3"
             src="../src/assets/port3.png "
